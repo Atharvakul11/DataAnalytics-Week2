@@ -1,0 +1,24 @@
+# Microsoft Office temporary files
+~$*
+
+# Power BI temporary files
+**/.pbi/
+*.abf
+
+# Redundant Power BI projects
+/04_PowerBI_Dashboard/Retail_Sales_Dashboard/
+/04_PowerBI_Dashboard/Retail_Sales_Dashboard.pbip
+/04_PowerBI_Dashboard/Retail_Sales_Dashboard.pbix.Report/
+/04_PowerBI_Dashboard/Retail_Sales_Dashboard.pbix.SemanticModel/
+
+# Optional documentation folder
+/05_Project_Documentation/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+/README_Visual_Package.zip

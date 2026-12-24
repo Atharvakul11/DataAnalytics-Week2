@@ -1,0 +1,19 @@
+Total Sales = SUM(Retail_Sales[sales])
+
+Total Profit = SUM(Retail_Sales[profit])
+
+Total Quantity Sold = SUM(Retail_Sales[quantity])
+
+Total Transactions = COUNTROWS(Retail_Sales)
+
+Average Transaction Sales = DIVIDE([Total Sales], [Total Transactions], 0)
+
+Total Cost = SUM(Retail_Sales[cost])
+
+Overall Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+
+Total Customers = DISTINCTCOUNT(Retail_Sales[customer_id])
+
+Profitable Transactions = COALESCE(CALCULATE(COUNTROWS(Retail_Sales), KEEPFILTERS(Retail_Sales[profit] > 0)), 0)
+
+Loss Making Transactions = COALESCE(CALCULATE(COUNTROWS(Retail_Sales), KEEPFILTERS(Retail_Sales[profit] < 0)), 0)

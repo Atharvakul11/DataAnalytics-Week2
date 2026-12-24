@@ -1,0 +1,59 @@
+# DATASET SOURCE AND DESCRIPTION
+
+Organization: WeIntern Pvt. Ltd.
+Internship Domain: Data Analytics
+Assignment: Week 2
+Student Name: Atharva Amardeep Kulkarni
+
+## 1. Dataset Information
+
+Dataset Name: Retail Sales Orders Dataset
+Dataset Source: DataBrighten
+Source Website: https://databrighten.com/
+Dataset Download Page: https://databrighten.com/datasets/sales-orders/
+Download Date: 21 December 2026
+Original File Name: sales-orders-1000.csv
+Project File Name: Raw_Dataset.csv
+File Format: CSV
+Total Records: 1000
+Total Columns: 19
+File Size: 161247 bytes
+Dataset Domain: Retail Sales and Business Analytics
+
+## 2. Dataset Description
+
+The dataset contains synthetic retail sales transactions, including order details, customer information, shipping information, geographical regions, product categories, product names, quantities, unit prices, discounts, sales, costs and profits.
+
+## 3. Purpose of Analysis
+
+- Understand retail sales transaction data.
+- Perform data cleaning and preparation using Microsoft Excel.
+- Calculate mathematical and statistical business metrics.
+- Analyse product and regional sales performance using SQL.
+- Develop an interactive retail sales dashboard using Power BI.
+- Generate meaningful business findings and recommendations.
+
+## 4. Tools and Technologies
+
+- Microsoft Excel
+- MySQL Server
+- MySQL Workbench
+- Microsoft Power BI Desktop
+- Visual Studio Code
+- Git and GitHub
+
+## 5. Dataset Limitations
+
+- The dataset contains synthetic practice transactions rather than actual company transactions.
+- The original dataset contains 19 columns, which exceeds the recommended range of 8–15 columns.
+- Relevant columns will be selected in the cleaned working dataset.
+- Business findings are limited to the information available in the dataset.
+- Data quality checks will be performed during the Excel data preparation stage.
+
+## 6. Data Integrity
+
+The original downloaded dataset will remain unchanged. A separate working copy will be created for data cleaning, mathematical calculations and statistical analysis.
+
+The same cleaned dataset will be used for Excel, SQL and Power BI to maintain consistency across all three projects.
+
+Instructor approval for the alternative dataset source: To be confirmed.

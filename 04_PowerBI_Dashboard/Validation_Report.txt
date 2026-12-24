@@ -1,0 +1,16 @@
+RETAIL SALES DASHBOARD — VALIDATION RESULTS
+
+PASS — Exact source CSV is copied into the bundle; byte-identical embedded gzip/base64 payload verified.
+PASS — 1,000 records, 15 original columns, 1,000 unique order IDs, no missing cells.
+PASS — Sales - cost = profit for all 1,000 records at cent precision.
+PASS — All 24 monthly aggregate rows reconcile to the SQL monthly export: count, sales, profit, units.
+PASS — All 10 measures independently reconciled to raw data. This is not a native DAX engine test.
+PASS — 21 applicable Microsoft JSON-schema documents validated; zero errors.
+PASS — 14 visual containers (5 cards, 5 charts/table, 3 slicers, 1 title), all within canvas and non-overlapping.
+PASS — All model field and measure names are defined; 36 explicit slicer filter interactions configured.
+PASS — Offline preview JavaScript executed in Node VM with simulated DOM: initial KPIs, chart markup, category, region, date and combined filters, invalid date, reset, sorting.
+PASS — Combined Technology + South + February 2023 filter yields 20,208.07 (independent CSV arithmetic).
+
+NOT TESTED — Native Power BI Desktop opening, report rendering, Power Query refresh, DAX engine, and native interactive filtering: Windows Power BI Desktop is unavailable.
+NOT TESTED — Browser visual rendering (local Chromium installation has no executable). Preview is JavaScript-logic-tested, not browser-rendered.
+NOT GENERATED — A native binary .pbix file. A PBIP project is supplied for Desktop verification and conversion.

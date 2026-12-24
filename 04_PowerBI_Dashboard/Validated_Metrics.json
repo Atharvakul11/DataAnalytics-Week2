@@ -1,0 +1,25 @@
+{
+  "Source": "Final_Dataset.csv",
+  "Validation": "Independent arithmetic; not native DAX execution",
+  "metrics": {
+    "Total Sales": 955613.76,
+    "Total Profit": 214946.97,
+    "Total Quantity Sold": 4769,
+    "Total Transactions": 1000,
+    "Total Cost": 740666.79,
+    "Total Customers": 576,
+    "Profitable Transactions": 928,
+    "Loss Making Transactions": 72,
+    "Average Transaction Sales": 955.61376,
+    "Overall Profit Margin": 0.22493080258702008
+  },
+  "monthlyRowsVerified": 24,
+  "records": 1000,
+  "originalColumns": 15,
+  "derivedColumns": [
+    "sales_month"
+  ],
+  "missingCells": 0,
+  "duplicateIDs": 0,
+  "profitMismatches": 0
+}
